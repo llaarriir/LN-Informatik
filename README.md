@@ -21,12 +21,10 @@ Wirtschaftliches Wachstum geht meist mit höherem Energieverbrauch einher, der w
 
 *Untersuchte Grössen*
 
-Wohlstand: Bruttoinlandprodukt (BIP) pro Kopf, in US-Dollar oder kaufkraftbereinigt.
-CO₂-Ausstoss: Tonnen CO₂ pro Kopf und Jahr, produktionsbasiert (Emissionen im eigenen Land) oder konsumbasiert (inklusive importierter Güter).
-Vergleichsebene: Länder, für ein bestimmtes Jahr (Querschnitt) oder über mehrere Jahre (Zeitverlauf).
+- Wohlstand: Bruttoinlandprodukt (BIP) pro Kopf, in US-Dollar oder kaufkraftbereinigt.
+- CO₂-Ausstoss: Tonnen CO₂ pro Kopf und Jahr, produktionsbasiert (Emissionen im eigenen Land) oder konsumbasiert (inklusive importierter Güter).
+- Vergleichsebene: Länder, für ein bestimmtes Jahr (Querschnitt) oder über mehrere Jahre (Zeitverlauf).
 
 *Hypothese*
 
 Je höher das BIP pro Kopf, desto höher ist im Durchschnitt der CO₂-Ausstoss pro Kopf. Einzelne Länder weichen davon ab, etwa durch einen hohen Anteil erneuerbarer oder nuklearer Energie, eine dienstleistungsorientierte Wirtschaft oder eine erdölbasierte Wirtschaft mit wenig Einwohnern.
-
-
