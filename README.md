@@ -1,6 +1,6 @@
-# Wirtschaftlicher Wohlstand und CO₂- Ausstoss pro Kopf im Ländervergleich
+# Wirtschaftlicher Wohlstand und CO₂-Ausstoss pro Kopf im Ländervergleich
 
-Besteht ein Zusammenhang zwischen dem wirtschaftlichen Wohlstand eines Landes und und dem CO₂-Ausstoss pro Kopf?
+Besteht ein Zusammenhang zwischen dem wirtschaftlichen Wohlstand eines Landes und dem CO₂-Ausstoss pro Kopf?
 
 ## Team:
 
