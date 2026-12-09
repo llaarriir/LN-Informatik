@@ -1,6 +1,6 @@
-# Wirtschaftlicher Wohlstand und CO₂- Ausstoss pro Kopf im Ländervergleich
+# Wirtschaftlicher Wohlstand und CO₂-Ausstoss pro Kopf im Ländervergleich
 
-Besteht ein Zusammenhang zwischen dem wirtschaftlichen Wohlstand eines Landes und und dem CO₂-Ausstoss pro Kopf?
+Besteht ein Zusammenhang zwischen dem wirtschaftlichen Wohlstand eines Landes und dem CO₂-Ausstoss pro Kopf?
 
 ## Team:
 
@@ -21,13 +21,24 @@ Wirtschaftliches Wachstum geht meist mit höherem Energieverbrauch einher, der w
 
 *Untersuchte Grössen*
 
-Wohlstand: Bruttoinlandprodukt (BIP) pro Kopf, in US-Dollar oder kaufkraftbereinigt.
-CO₂-Ausstoss: Tonnen CO₂ pro Kopf und Jahr, produktionsbasiert (Emissionen im eigenen Land) oder konsumbasiert (inklusive importierter Güter).
-Vergleichsebene: Länder, für ein bestimmtes Jahr (Querschnitt) oder über mehrere Jahre (Zeitverlauf).
+- Wohlstand: Bruttoinlandprodukt (BIP) pro Kopf, inflations- und kaufkraftbereinigt (internationale $).
+- CO₂-Ausstoss: **konsumbasierte** Emissionen in Tonnen CO₂ pro Kopf und Jahr (inklusive Emissionen in importierten Gütern, ohne exportierte).
+- Vergleichsebene: Länder im Jahr 2023 (Querschnitt) und von 1990 bis 2024 (Zeitverlauf).
 
 *Hypothese*
 
 Je höher das BIP pro Kopf, desto höher ist im Durchschnitt der CO₂-Ausstoss pro Kopf. Einzelne Länder weichen davon ab, etwa durch einen hohen Anteil erneuerbarer oder nuklearer Energie, eine dienstleistungsorientierte Wirtschaft oder eine erdölbasierte Wirtschaft mit wenig Einwohnern.
 
+## Struktur: 4 Schritte der Datenanalyse
 
+Das Notebook folgt denselben 4 Schritten wie die Datenanalyse in Excel. Am Anfang steht die Fragestellung.
 
+1. **Daten importieren**: CSV einlesen, sprechende Spaltennamen, Long-Format
+2. **Daten explorieren**: jede Spalte einzeln untersuchen (Häufigkeiten, Statistik, Histogramm)
+3. **Daten analysieren**: Aggregate entfernen, Pivot, Korrelation BIP–CO₂, Einkommensgruppen, Veränderung 2013–2023
+4. **Darstellung und Plausibilisierung**: Streudiagramm, weitere Diagramme, Beobachtungen, Interpretation mit Quellen
+
+## Dateien
+
+- `dataframe_co2.ipynb`: Notebook mit der Analyse
+- `co2-vsgdp.csv`: Rohdaten von [Our World in Data](https://ourworldindata.org/grapher/consumption-co2-per-capita-vs-gdppc)
